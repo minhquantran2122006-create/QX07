@@ -1,0 +1,1 @@
+# Không cần cài thêm thư viện: app1.py chỉ dùng thư viện chuẩn của Python.
